@@ -1,41 +1,69 @@
-<div id="header" align="center">
-    <img src="https://media.giphy.com/media/QQQoLTqkm7v3y/giphy.gif" alt="">
-    <h1 align="center">Hello 👋, I'm Antoniza</h1>
-    <h3 align="center">A passionate web full stack developer from Honduras. I like to work in new ideas and new challenges that make me improve
-        every day and althrough i may be somewhat inexperienced in some things, i work hard to overcome them and thus be able to support my entire work team.
-    </h3>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://antoniza.me/images/LogoF_ANTDEV_Light.png">
+    <img src="https://antoniza.me/images/LogoF_ANTDEV_Dark.png" alt="Antoniza Solutions" height="110">
+  </picture>
+
+  <h1>Hola 👋, soy Antoniza</h1>
+
+  <p><strong>Desarrollo de software a la medida desde Honduras 🇭🇳</strong><br>
+  Creo sistemas web, apps y herramientas para escuelas, comercios y empresas en <a href="https://antoniza.me">Antoniza Solutions</a>.</p>
+
+  <p><em>Full stack developer from Honduras, building web systems, apps and developer tools.</em></p>
+
+  <a href="https://antoniza.me"><img src="https://img.shields.io/badge/antoniza.me-4a74b3?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Sitio web"></a>
+  <a href="https://wa.me/50433542050"><img src="https://img.shields.io/badge/WhatsApp-1f8f4e?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+  <a href="mailto:antdev@antoniza.me"><img src="https://img.shields.io/badge/antdev%40antoniza.me-0b1626?style=for-the-badge&logo=maildotru&logoColor=white" alt="Correo"></a>
 </div>
 
+## 🚀 Lo que he creado
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ohmyschool.antoniza.me"><img src="https://antoniza.me/images/products/ohmyschool.png" alt="Página principal de OhMySchool"></a>
+      <h3>🏫 <a href="https://ohmyschool.antoniza.me">OhMySchool</a></h3>
+      Gestión escolar completa: matrícula, notas, asistencia, cobros, planilla, portal para padres y transporte en vivo.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://antoniza.me/punto-de-venta"><img src="https://antoniza.me/images/products/pos.png" alt="Pantalla de venta del punto de venta"></a>
+      <h3>🧾 <a href="https://antoniza.me/punto-de-venta">Punto de venta</a></h3>
+      Para restaurantes y comercios: facturación con CAI, varias sucursales, combos, recetas e inventario.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://antoniza.me/myownauditor"><img src="https://antoniza.me/images/products/myownauditor.png" alt="Pantallas de MyOwnAuditor"></a>
+      <h3>🔒 <a href="https://antoniza.me/myownauditor">MyOwnAuditor</a></h3>
+      App Android gratis para tus finanzas, en lempiras y dólares. Sin internet: tus datos no salen del teléfono.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://antoniza.me/termant"><img src="https://antoniza.me/images/products/termant.png" alt="Código en vivo en TermAnt"></a>
+      <h3>🐜 <a href="https://antoniza.me/termant">TermAnt</a></h3>
+      Programa gratis para practicar estructuras de datos: código en vivo, errores explicados y 405 ejercicios contra reloj.
+    </td>
+  </tr>
+</table>
+
+## 🛠️ Con qué trabajo
+
+**Backend**&nbsp; ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-3c873a?logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![.NET](https://img.shields.io/badge/C%23_.NET-512BD4?logo=dotnet&logoColor=white) ![Java](https://img.shields.io/badge/Java-b07219)
+
+**Frontend**&nbsp; ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232a?logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-c3002f?logo=angular&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0b7285?logo=tailwindcss&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white)
+
+**Datos**&nbsp; ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-a91d22) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+
+## 💼 En qué te puedo ayudar
+
+- **[Desarrollo a la medida](https://antoniza.me/servicios/desarrollo-a-la-medida):** el sistema que tu negocio necesita.
+- **[APIs e integraciones](https://antoniza.me/servicios/apis-e-integraciones):** tus herramientas conectadas entre sí.
+- **[Migración de sistemas](https://antoniza.me/servicios/migracion-de-sistemas):** del sistema viejo o de Excel a uno nuevo.
+- **[Auditoría de sistemas](https://antoniza.me/servicios/auditoria-de-sistemas):** accesos, respaldos y rendimiento revisados.
+- **[Páginas web, dominios y hosting](https://antoniza.me/servicios/paginas-web-dominios-y-hosting):** tu empresa en línea.
+
 ---
-### 📖 About Me:
 
-- 📬 How to reach me **antoniza.developer@gmail.com**
-
-- ✍ I'm currently learning **PHP8**
-
-<div align="left">
-    <h3> 🔨 Languages and Tools </h3>
-    <div>
-        <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="40" height="40">&nbsp;
-        <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="40" height="40">&nbsp;
-        <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" height="40">&nbsp;
-        <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" title="Bootstrap" width="40" height="40">&nbsp;
-        <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/react/react-original.svg" alt="ReactJs" title="ReactJs" width="40" height="40">&nbsp;
-        <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/php/php-original.svg" alt="PHP" title="VSCode" width="40" height="40">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/laravel/laravel-plain.svg" alt="VSCode" title="Laravel" width="40" height="40">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/nodejs/nodejs-original.svg" alt="NodeJs" title="NodeJs" width="40" height="40">&nbsp;
-        <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" width="40" height="40">&nbsp;
-        <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="40" height="40">&nbsp;
-        <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/vscode/vscode-original.svg" alt="VSCode" title="VSCode" width="40" height="40">
-    </div>
+<div align="center">
+  ¿Tienes un proyecto en mente? <a href="https://antoniza.me/#contacto"><strong>Cuéntamelo</strong></a> ☕
 </div>
 
----
-
-### 📊 My Stats:
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Antoniza&theme=github-dark)](https://git.io/streak-stats)
-
-![Antoniza GitHub stats](https://github-readme-stats.vercel.app/api?username=Antoniza&show_icons=true&theme=radical)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Antoniza&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
