@@ -26,8 +26,8 @@
       Gestión escolar completa: matrícula, notas, asistencia, cobros, planilla, portal para padres y transporte en vivo.
     </td>
     <td width="50%" valign="top">
-      <a href="https://antoniza.me/punto-de-venta"><img src="https://antoniza.me/images/products/pos.png" alt="Pantalla de venta del punto de venta"></a>
-      <h3>🧾 <a href="https://antoniza.me/punto-de-venta">Punto de venta</a></h3>
+      <a href="https://antoniza.me/point-of-sale"><img src="https://antoniza.me/images/products/pos.png" alt="Pantalla de venta del punto de venta"></a>
+      <h3>🧾 <a href="https://antoniza.me/point-of-sale">Punto de venta</a></h3>
       Para restaurantes y comercios: facturación con CAI, varias sucursales, combos, recetas e inventario.
     </td>
   </tr>
@@ -55,15 +55,14 @@
 
 ## 💼 En qué te puedo ayudar
 
-- **[Desarrollo a la medida](https://antoniza.me/servicios/desarrollo-a-la-medida):** el sistema que tu negocio necesita.
-- **[APIs e integraciones](https://antoniza.me/servicios/apis-e-integraciones):** tus herramientas conectadas entre sí.
-- **[Migración de sistemas](https://antoniza.me/servicios/migracion-de-sistemas):** del sistema viejo o de Excel a uno nuevo.
-- **[Auditoría de sistemas](https://antoniza.me/servicios/auditoria-de-sistemas):** accesos, respaldos y rendimiento revisados.
-- **[Páginas web, dominios y hosting](https://antoniza.me/servicios/paginas-web-dominios-y-hosting):** tu empresa en línea.
+- **[Desarrollo a la medida](https://antoniza.me/services/custom-development):** el sistema que tu negocio necesita.
+- **[APIs e integraciones](https://antoniza.me/services/apis-and-integrations):** tus herramientas conectadas entre sí.
+- **[Migración de sistemas](https://antoniza.me/services/system-migration):** del sistema viejo o de Excel a uno nuevo.
+- **[Auditoría de sistemas](https://antoniza.me/services/system-audit):** accesos, respaldos y rendimiento revisados.
+- **[Páginas web, dominios y hosting](https://antoniza.me/services/websites-domains-and-hosting):** tu empresa en línea.
 
 ---
 
 <div align="center">
   ¿Tienes un proyecto en mente? <a href="https://antoniza.me/#contacto"><strong>Cuéntamelo</strong></a> ☕
 </div>
-
