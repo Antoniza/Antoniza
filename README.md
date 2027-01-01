@@ -26,9 +26,9 @@
       Gestión escolar completa: matrícula, notas, asistencia, cobros, planilla, portal para padres y transporte en vivo.
     </td>
     <td width="50%" valign="top">
-      <a href="https://antoniza.me/point-of-sale"><img src="https://antoniza.me/images/products/pos.png" alt="Pantalla de venta del punto de venta"></a>
-      <h3>🧾 <a href="https://antoniza.me/point-of-sale">Punto de venta</a></h3>
-      Para restaurantes y comercios: facturación con CAI, varias sucursales, combos, recetas e inventario.
+      <a href="https://antoniza.me/point-of-sale"><img src="https://antoniza.me/images/products/pos.png" alt="Pantalla de venta de VendAnt"></a>
+      <h3>🧾 <a href="https://antoniza.me/point-of-sale">VendAnt</a></h3>
+      Punto de venta para tiendas, restaurantes y comercios: factura con CAI, inventario, compras, planillas y contabilidad de todas tus sucursales.
     </td>
   </tr>
   <tr>
